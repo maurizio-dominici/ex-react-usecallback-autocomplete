@@ -1,0 +1,124 @@
+/* 🌐 Global Box Model: intuitivo e prevedibile */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 🧼 Pulizia margini di default */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* ✍️ Miglioramenti tipografici */
+body {
+  line-height: 1.6; /* leggermente più arioso */
+  font-family: system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fdfdfd;
+  color: #333;
+}
+
+/* 🖼️ Media: comportamento coerente e responsivo */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 📝 Form: eredita lo stile del testo */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+/* 🧵 Testo: evita rotture sgradevoli */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+/* 🧱 Contesto di stacking isolato */
+#root,
+#__next {
+  isolation: isolate;
+  position: relative;
+  z-index: 0;
+}
+
+/* 🔘 Bottoni */
+.button {
+  display: inline-block;
+  padding: 0.6em 1.2em;
+  background-color: #0077cc;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #005fa3;
+}
+
+.button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* 🧾 Card */
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  margin: 1rem 0;
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* 🖊️ Input */
+.input {
+  width: 100%;
+  padding: 0.75em;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.input:focus {
+  border-color: #0077cc;
+  outline: none;
+}
+
+/* 🧩 Etichette */
+.label {
+  display: block;
+  margin-bottom: 0.5em;
+  font-weight: 500;
+  color: #333;
+}
